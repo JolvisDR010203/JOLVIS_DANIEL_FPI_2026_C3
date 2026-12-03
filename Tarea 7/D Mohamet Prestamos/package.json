@@ -1,0 +1,13 @@
+{
+  "name": "d-mohamet-prestamos",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sistema de gestión de préstamos de vehículos",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22.5"
+  }
+}
