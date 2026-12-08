@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "libros": [
+    {
+      "id": 1,
+      "titulo": "Libro valido",
+      "autor": "Autor valido",
+      "cantidad_total": 1,
+      "cantidad_disponible": 1
+    }
+  ],
+  "estudiantes": [
+    {
+      "id": 1,
+      "nombre": "Estudiante valido",
+      "carrera": "Carrera",
+      "activo": 1
+    }
+  ],
+  "empleados": [
+    {
+      "id": 1,
+      "nombre": "Empleado valido",
+      "rol": "Rol",
+      "activo": 1
+    }
+  ],
+  "prestamos": [
+    {
+      "id": 1,
+      "libro_id": 999,
+      "estudiante_id": 1,
+      "empleado_id": 1,
+      "fecha_prestamo": "2026-12-01",
+      "fecha_limite": "2026-12-24",
+      "fecha_devolucion": "",
+      "estado": "ACTIVO"
+    }
+  ]
+}

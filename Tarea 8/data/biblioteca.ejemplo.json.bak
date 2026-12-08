@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "libros": [
+    {
+      "id": 1,
+      "titulo": "Cien años de soledad",
+      "autor": "Gabriel García Márquez",
+      "cantidad_total": 3,
+      "cantidad_disponible": 2
+    },
+    {
+      "id": 2,
+      "titulo": "El Quijote",
+      "autor": "Miguel de Cervantes",
+      "cantidad_total": 1,
+      "cantidad_disponible": 1
+    },
+    {
+      "id": 23,
+      "titulo": "Mujercita",
+      "autor": "Louisa May alcott",
+      "cantidad_total": 12,
+      "cantidad_disponible": 12
+    },
+    {
+      "id": 3,
+      "titulo": "1984",
+      "autor": "George Orwell",
+      "cantidad_total": 12,
+      "cantidad_disponible": 12
+    }
+  ],
+  "estudiantes": [
+    {
+      "id": 1,
+      "nombre": "Ana Pérez",
+      "carrera": "Ingeniería en Sistemas",
+      "activo": 1
+    },
+    {
+      "id": 2,
+      "nombre": "ZOlia Allit",
+      "carrera": "Ingenieria Telematica ",
+      "activo": 1
+    }
+  ],
+  "empleados": [
+    {
+      "id": 1,
+      "nombre": "Luis Mora",
+      "rol": "Bibliotecario",
+      "activo": 1
+    }
+  ],
+  "prestamos": [
+    {
+      "id": 1,
+      "libro_id": 1,
+      "estudiante_id": 1,
+      "empleado_id": 1,
+      "fecha_prestamo": "2026-12-01",
+      "fecha_limite": "2026-12-24",
+      "fecha_devolucion": "",
+      "estado": "ACTIVO"
+    }
+  ]
+}
